@@ -3,7 +3,7 @@
     <title>Beckett Gordon&#x27;s Portfolio</title>
     <link href="https://beckettrgordon.github.io/portfolio/feed.xml" rel="self" />
     <link href="https://beckettrgordon.github.io/portfolio" />
-    <updated>2026-09-27T22:40:02-04:00</updated>
+    <updated>2026-12-22T22:43:25-05:00</updated>
     <author>
         <name>Beckett Gordon</name>
     </author>
@@ -65,7 +65,7 @@
     </h2>
 
   <p>
-    FSAE rules require that the brake pedal system must withstand a force of 2000 N "panic braking" applied to the pedal. If one master cylinder fails mid-drive, the forces on the carriage increase, so this was also considered.
+    FSAE rules require that the brake pedal system must withstand a force of 2000 N "panic braking" applied to the pedal. If one master cylinder fails mid-drive, the forces on the carriage increase; this was our new load case.
   </p>
 
     <h2 id="pedal-statics">
