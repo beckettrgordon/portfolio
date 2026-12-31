@@ -3,7 +3,7 @@
     <title>Beckett Gordon&#x27;s Portfolio</title>
     <link href="https://beckettrgordon.github.io/portfolio/feed.xml" rel="self" />
     <link href="https://beckettrgordon.github.io/portfolio" />
-    <updated>2026-12-30T23:17:25-05:00</updated>
+    <updated>2026-12-31T15:31:51-05:00</updated>
     <author>
         <name>Beckett Gordon</name>
     </author>
@@ -92,24 +92,21 @@
     </h2>
 
   <p>
-    FSAE rules require that the brake pedal system must withstand a force of 2000 N "panic braking" applied to the pedal. If one master cylinder fails mid-drive, the forces on the carriage increase; this was our new load case.
+    FSAE rules require that the brake pedal system must withstand a force of 2000 N "panic braking" applied to the pedal; we use a calculator based on pedal geometry to derive the load case for the brake carriage. We also derived a load case where one master cylinder failed, so all the force was on one side of the carriage.
   </p>
 
-    <h2 id="pedal-statics">
-      Pedal Statics
-    </h2>
-
-  <p>
-    
-  </p>
-
-    <h2 id="fea">
-      FEA
+    <h2 id="pedal-fea">
+      Pedal FEA
     </h2>
 
   <div  class="gallery-wrapper">
-    <div class="gallery" data-columns="3">
+    <div class="gallery" data-columns="2">
       <figure class="gallery__item">
+      <a href="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/Screenshot-2026-12-31-151224.png" data-size="558x471">
+        <img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/Screenshot-2026-12-31-151224-thumbnail.png" height="471" width="558" alt="" >
+      </a>
+      <figcaption>Boundary Conditions</figcaption>
+    </figure><figure class="gallery__item">
       <a href="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/bconvergence-2.png" data-size="472x354">
         <img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/bconvergence-2-thumbnail.png" height="354" width="472" alt="" >
       </a>
@@ -129,7 +126,36 @@
   </div>
 
   <p>
-    My analysis shown is for the brake pedal; boundary conditions include a pinned support at the bottom of the pedal and a fixed support at the balance bar connection (the large circle). The pedal is loaded by a 2000 N distributed force on the top face where it attaches to the toe plate.
+    Boundary conditions include a pinned support at the bottom of the pedal and a fixed support at the balance bar connection (the large circle). The pedal is loaded by a 2000 N distributed force on the top face where it attaches to the toe plate.
+  </p>
+
+    <h2 id="carriage-fea">
+      Carriage FEA
+    </h2>
+
+  <div  class="gallery-wrapper">
+    <div class="gallery" data-columns="3">
+      <figure class="gallery__item">
+      <a href="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/Screenshot-2026-12-31-151528.png" data-size="550x451">
+        <img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/Screenshot-2026-12-31-151528-thumbnail.png" height="451" width="550" alt="" >
+      </a>
+      <figcaption>Boundary Conditions</figcaption>
+    </figure><figure class="gallery__item">
+      <a href="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/Screenshot-2026-12-31-151538.png" data-size="345x285">
+        <img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/Screenshot-2026-12-31-151538-thumbnail.png" height="285" width="345" alt="" >
+      </a>
+      <figcaption>Von Mises Stress</figcaption>
+    </figure><figure class="gallery__item">
+      <a href="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/Screenshot-2026-12-31-151813.png" data-size="375x281">
+        <img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/6/gallery/Screenshot-2026-12-31-151813-thumbnail.png" height="281" width="375" alt="" >
+      </a>
+      <figcaption>Yield Location</figcaption>
+    </figure>
+    </div>
+  </div>
+
+  <p>
+    The carriage is fixed to the slider brackets below at the bolt holes; it's loaded by the pedal and master cylinder reaction forces and the pedal torque on the shoulder bolt. If one master cylinder fails, I found that the carriage fails at the edge of the bolt hole and the thin flange, with a FOS of 0.91.
   </p>
             ]]>
         </content>
