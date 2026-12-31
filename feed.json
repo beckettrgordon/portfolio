@@ -14,14 +14,14 @@
             "url": "https://beckettrgordon.github.io/portfolio/pneumatic-thruster.html",
             "title": "Pneumatic Thruster",
             "summary": "Background In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics&hellip;",
-            "content_html": "<h1>Background</h1>\n<p>In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics and Control Systems Lab at Georgia Tech. My final report is linked <a href=\"/media/files/astros_report_revised.pdf\">here</a>.</p>\n<p> </p>\n<h1>Thruster CAD</h1>\n<p> </p>",
+            "content_html": "<h1>Background</h1>\n<p>In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics and Control Systems Lab at Georgia Tech. My final report is linked <a href=\"https://beckettrgordon.github.io/portfolio/media/files/astros_report_final.pdf\">here</a>.</p>\n<p> </p>\n<h1>Thruster CAD</h1>\n<p> </p>",
             "author": {
                 "name": "Beckett Gordon"
             },
             "tags": [
             ],
             "date_published": "2026-09-22T17:41:28-04:00",
-            "date_modified": "2026-12-30T19:55:49-05:00"
+            "date_modified": "2026-12-30T20:02:27-05:00"
         },
         {
             "id": "https://beckettrgordon.github.io/portfolio/fsae-brake-pedal.html",

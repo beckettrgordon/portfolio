@@ -3,7 +3,7 @@
     <title>Beckett Gordon&#x27;s Portfolio</title>
     <link href="https://beckettrgordon.github.io/portfolio/feed.xml" rel="self" />
     <link href="https://beckettrgordon.github.io/portfolio" />
-    <updated>2026-12-30T19:55:49-05:00</updated>
+    <updated>2026-12-30T20:02:27-05:00</updated>
     <author>
         <name>Beckett Gordon</name>
     </author>
@@ -26,7 +26,7 @@
         <content type="html">
             <![CDATA[
                 <h1>Background</h1>
-<p>In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics and Control Systems Lab at Georgia Tech. My final report is linked <a href="/media/files/astros_report_revised.pdf">here</a>.</p>
+<p>In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics and Control Systems Lab at Georgia Tech. My final report is linked <a href="https://beckettrgordon.github.io/portfolio/media/files/astros_report_final.pdf">here</a>.</p>
 <p> </p>
 <h1>Thruster CAD</h1>
 <p> </p>
