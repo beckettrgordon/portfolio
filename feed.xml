@@ -3,7 +3,7 @@
     <title>Beckett Gordon&#x27;s Portfolio</title>
     <link href="https://beckettrgordon.github.io/portfolio/feed.xml" rel="self" />
     <link href="https://beckettrgordon.github.io/portfolio" />
-    <updated>2026-12-22T22:43:25-05:00</updated>
+    <updated>2026-12-30T19:54:10-05:00</updated>
     <author>
         <name>Beckett Gordon</name>
     </author>
@@ -20,13 +20,13 @@
         <updated>2026-09-22T17:41:28-04:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Background I worked with a team of two undergraduate research students to improve on the pneumatic thruster design of the&hellip;
+                    Background In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                 <h1>Background</h1>
-<p>I worked with a team of two undergraduate research students to improve on the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics and Control Systems Lab at Georgia Tech.</p>
+<p>In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics and Control Systems Lab at Georgia Tech. The thrusters were inc</p>
 <h1>Thruster CAD</h1>
 <p> </p>
             ]]>
@@ -102,7 +102,7 @@
   </div>
 
   <p>
-    
+    My analysis shown is for the brake pedal; boundary conditions include a pinned support at the bottom of the pedal and a fixed support at the balance bar connection (the large circle). The pedal is loaded by a 2000 N distributed force on the top face where it attaches to the toe plate.
   </p>
             ]]>
         </content>
