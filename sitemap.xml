@@ -26,7 +26,35 @@
 </url>
 <url>
 <loc>https://beckettrgordon.github.io/portfolio/pneumatic-thruster.html</loc>
-<lastmod>2026-12-30T20:02:27-05:00</lastmod>
+<lastmod>2026-12-30T20:42:33-05:00</lastmod>
+<image:image>
+<image:loc>https://beckettrgordon.github.io/portfolio/media/posts/7/full_assy.png</image:loc>
+<image:title><![CDATA[Thruster CAD Assembly]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://beckettrgordon.github.io/portfolio/media/posts/7/pneumatic_diagram.png</image:loc>
+<image:title><![CDATA[Pneumatic Diagram]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_boundaries-thumbnail.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_convergence-thumbnail.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_pressure-thumbnail.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_velocity-thumbnail.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://beckettrgordon.github.io/portfolio/media/posts/7/mount_v2_real.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
 </url>
 <url>
 <loc>https://beckettrgordon.github.io/portfolio/projects.html</loc>

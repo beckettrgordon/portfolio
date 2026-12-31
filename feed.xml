@@ -3,7 +3,7 @@
     <title>Beckett Gordon&#x27;s Portfolio</title>
     <link href="https://beckettrgordon.github.io/portfolio/feed.xml" rel="self" />
     <link href="https://beckettrgordon.github.io/portfolio" />
-    <updated>2026-12-30T20:02:27-05:00</updated>
+    <updated>2026-12-30T20:42:33-05:00</updated>
     <author>
         <name>Beckett Gordon</name>
     </author>
@@ -26,9 +26,35 @@
         <content type="html">
             <![CDATA[
                 <h1>Background</h1>
-<p>In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics and Control Systems Lab at Georgia Tech. My final report is linked <a href="https://beckettrgordon.github.io/portfolio/media/files/astros_report_final.pdf">here</a>.</p>
-<p> </p>
+<p>In this project, I aimed to improve the pneumatic thruster design of the ASTROS spacecraft simulator for the Dynamics and Control Systems Lab at Georgia Tech. My final report is linked <a href="https://beckettrgordon.github.io/portfolio/media/files/astros_report_final.pdf">here</a>. </p>
 <h1>Thruster CAD</h1>
+<p>I created a full model of the current thruster assembly to establish a baseline for CFD analysis and support future design iterations.</p>
+<figure class="post__image"><img loading="lazy"  src="https://beckettrgordon.github.io/portfolio/media/posts/7/full_assy.png" alt="Thruster CAD Assembly" width="215" height="377" sizes="(min-width: 37.5em) 1600px, 80vw" srcset="https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/full_assy-xs.png 384w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/full_assy-sm.png 600w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/full_assy-md.png 768w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/full_assy-lg.png 1200w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/full_assy-xl.png 1600w"></figure>
+<h1>COTS Thruster Design</h1>
+<p>The old thruster design was inconsistent, and often took up to a full day to tune. I suggested replacing the custom solenoid, which had inconsistent wear and different springs and screws, with a commercial off the shelf (COTS) solenoid to reduce inconsistency.</p>
+<figure class="post__image"><img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/7/pneumatic_diagram.png" alt="Pneumatic Diagram" width="590" height="268" sizes="(min-width: 37.5em) 1600px, 80vw" srcset="https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/pneumatic_diagram-xs.png 384w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/pneumatic_diagram-sm.png 600w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/pneumatic_diagram-md.png 768w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/pneumatic_diagram-lg.png 1200w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/pneumatic_diagram-xl.png 1600w">
+<figcaption>COTS Solenoid Pneumatic Diagram</figcaption>
+</figure>
+<h1>Thruster CFD</h1>
+<p>After my changes to the design, I analysed the flow through the system in Ansys Fluent, finding that the pressure and velocity from the outlet was consistent with measured values from our pressure transducer.</p>
+<div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="2" data-is-empty="false">
+<figure class="gallery__item"><a href="https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_boundaries.png" data-size="618x276"><img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_boundaries-thumbnail.png" alt="" width="618" height="276"></a>
+<figcaption>Boundary Conditions</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_convergence.png" data-size="957x451"><img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_convergence-thumbnail.png" alt="" width="768" height="362"></a>
+<figcaption>Convergence Graph</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_pressure.png" data-size="792x372"><img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_pressure-thumbnail.png" alt="" width="768" height="361"></a>
+<figcaption>Pressure Gradient</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_velocity.png" data-size="805x375"><img loading="lazy" src="https://beckettrgordon.github.io/portfolio/media/posts/7/gallery/model_v2_velocity-thumbnail.png" alt="" width="768" height="358"></a>
+<figcaption>Velocity Gradient</figcaption>
+</figure>
+</div></div>
+<h1>Force Sensor</h1>
+<p>While working on the new design, I developed a force sensor to correlate pressure transducer values to output forces, and provide an interface to speed up calibration.</p>
+<figure class="post__image"><img loading="lazy"  src="https://beckettrgordon.github.io/portfolio/media/posts/7/mount_v2_real.png" alt="" width="203" height="271" sizes="(min-width: 37.5em) 1600px, 80vw" srcset="https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/mount_v2_real-xs.png 384w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/mount_v2_real-sm.png 600w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/mount_v2_real-md.png 768w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/mount_v2_real-lg.png 1200w ,https://beckettrgordon.github.io/portfolio/media/posts/7/responsive/mount_v2_real-xl.png 1600w"></figure>
+<p> </p>
 <p> </p>
             ]]>
         </content>
